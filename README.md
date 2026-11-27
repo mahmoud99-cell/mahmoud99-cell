@@ -1,9 +1,8 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Mahmoud Nabil Hemida — Full-Stack Developer and AI/NLP" width="100%" />
+  <img src="./assets/header.svg" alt="Mahmoud Hemida - Full-Stack Developer and AI/NLP" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://mahmoud99-cell.github.io">Portfolio</a> ·
   <a href="https://github.com/mahmoud99-cell">GitHub</a>
 </p>
 
@@ -13,21 +12,15 @@
 
 ## What I do
 
-I hold an M.Sc. in Computer Science from TU Darmstadt and focus on building practical software and exploring applied AI. My experience spans full-stack web development, AI-powered product features, and NLP research.
+I hold an M.Sc. in Computer Science and focus on building practical software and exploring applied AI. My experience spans full-stack web development, AI-powered product features, and NLP research.
 
-- **Product engineering** — building web applications and features from implementation through delivery.
-- **Applied AI** — integrating language models, retrieval-augmented generation, and AI tools into useful workflows.
-- **NLP research** — experimenting with language models and evaluating their behaviour, including political bias.
+- **Product engineering** - building web applications and features from implementation through delivery.
+- **Applied AI** - integrating language models, retrieval-augmented generation, and AI tools into useful workflows.
+- **NLP research** - experimenting with language models and evaluating their behaviour, including political bias.
 
 <p align="center">
   <img src="./assets/skills.svg" alt="Technology stack" width="100%" />
 </p>
-
-## Research & experience
-
-- **Research Assistant — RPTU** — supporting political data collection, NLP workflows and experiments with language models.
-- **Frontend Intern — etalytics** — worked with Angular and Python on energy-management software and UI improvements.
-- **Full-Stack Developer — Blended** — developed educational product features and AI-powered teacher tools with TypeScript, LangChain.js and the MERN stack.
 
 ## Selected work
 

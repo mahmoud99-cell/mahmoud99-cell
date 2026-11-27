@@ -55,8 +55,6 @@ I hold an M.Sc. in Computer Science from TU Darmstadt and focus on building prac
 
 ## Contribution snake
 
-The snake animation is generated daily by the GitHub Actions workflow in `.github/workflows/snake.yml`. After pushing this repository, enable GitHub Actions and allow it to write repository contents.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud99-cell/mahmoud99-cell/output/github-contribution-grid-snake-dark.svg" />
